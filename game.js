@@ -43,7 +43,7 @@ const INITIAL_PADDLE_WIDTH = screenWidth >= widthThreshold ? 150 : 75;
 const PADDLE_HEIGHT = screenWidth >= widthThreshold ? 15 : 8;
 const BALL_RADIUS = screenWidth >= widthThreshold ? 8 : 6;
 const BRICK_ROW_COUNT = 3;
-const BRICK_COLUMN_COUNT = 8;
+const BRICK_COLUMN_COUNT = 4;
 const BRICK_WIDTH = screenWidth >= widthThreshold ? 65 : 32;
 const BRICK_HEIGHT = screenWidth >= widthThreshold ? 20 : 10;
 const BRICK_PADDING = screenWidth >= widthThreshold ? 8 : 4;
@@ -54,7 +54,7 @@ const PADDLE_BOTTOM_OFFSET = screenWidth >= widthThreshold ? 30 : 15;
 const BALL_BOTTOM_OFFSET = screenWidth >= widthThreshold ? 40 : 20;
 
 // Level progression constants
-const INITIAL_BALL_SPEED = screenWidth >= widthThreshold ? 7 : 6;
+const INITIAL_BALL_SPEED = screenWidth >= widthThreshold ? 5 : 4;
 const LEVEL_SPEED_INCREASE = 1.1; // 10% increase
 const LEVEL_WIDTH_DECREASE = 0.9; // 10% decrease
 
@@ -430,7 +430,7 @@ function handleBallMiss() {
 }
 
 function drawBricks() {
-  ctx.fillStyle = '#FF3333';
+  ctx.fillStyle = '#9B59B6';
   ctx.beginPath();
   for (let i = 0; i < bricks.length; i += 3) {
       if (bricks[i + 2] === 1) {
@@ -442,7 +442,7 @@ function drawBricks() {
 
 function drawGame() {
   // Draw paddle
-  ctx.fillStyle = '#3399CC';
+  ctx.fillStyle = '#FFD700';
   ctx.fillRect(gameState.paddle.x, gameState.paddle.y, gameState.paddle.width, PADDLE_HEIGHT);
 
   // Draw ball
