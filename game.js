@@ -447,7 +447,7 @@ function drawGame() {
 
   // Draw ball
   if (gameState.ball.active) {
-      ctx.fillStyle = '#33FF99';
+      ctx.fillStyle = '#FF69B4';
       ctx.beginPath();
       ctx.arc(gameState.ball.x, gameState.ball.y, BALL_RADIUS, 0, Math.PI * 2);
       ctx.fill();
