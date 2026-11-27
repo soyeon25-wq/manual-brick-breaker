@@ -1,3 +1,7 @@
+> 이 저장소는 [collidingScopes/manual-brick-breaker](https://github.com/collidingScopes/manual-brick-breaker)를 Fork하여 수정한 버전입니다. (MIT License)
+> 수정 내용: 벽돌 수 8개 → 4개, 공 속도 감소, 벽돌·패들·공 색 변경
+> 실행 주소: https://soyeon25-wq.github.io/manual-brick-breaker/
+
 Manual Brick Breaker
 =======
 <img src="assets/siteOGImage3.png">
